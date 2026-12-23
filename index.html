@@ -19,7 +19,7 @@
     <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
     <nav id="mainNav">
       <a href="#home">Home</a><a href="#shop">Shop</a><a href="#categories">Categories</a>
-      <a href="#group-buying">Group Buying</a><a href="#about">About</a><a href="#contact">Contact</a>
+      <a href="#group-buying">Group Buying</a><a href="#loyalty">Rewards</a><a href="#about">About</a><a href="#contact">Contact</a>
     </nav>
     <div class="header-actions">
       <button class="icon-btn" id="wishlistOpen" aria-label="Wishlist">♡ <span id="wishCount">0</span></button>
@@ -70,6 +70,16 @@
       <p class="empty-state hidden" id="noProducts">No products found. Try another search.</p>
     </section>
 
+    <section class="section recommendation-section" id="recommendations">
+      <div class="section-heading"><div><span class="eyebrow">PICKED FOR YOU</span><h2>Recommended for you</h2><p>Discover more products based on popular SHOPMATE picks.</p></div><span class="pill">Personalised picks ✦</span></div>
+      <div class="product-grid" id="recommendationGrid"></div>
+      <p class="recommendation-note" id="recommendationNote">Recommendations are demo suggestions and update based on your shopping activity.</p>
+    </section>
+
+    <section class="section loyalty-section" id="loyalty">
+      <div class="loyalty-card"><div><span class="eyebrow light">SHOPMATE REWARDS</span><h2>Every purchase brings a little reward.</h2><p>Earn 1 point for every LKR 1,000 spent in this demo. Collect 100 points to unlock a LKR 500 checkout reward.</p><div class="loyalty-progress"><span id="loyaltyProgress"></span></div><small id="loyaltyStatus">0 points collected · 100 points unlock a reward</small></div><div class="loyalty-score"><span>YOUR POINTS</span><strong id="loyaltyPoints">0</strong><button class="btn btn-light" id="redeemReward" type="button">Redeem LKR 500</button><small id="redeemStatus">Available at 100 points</small></div></div>
+    </section>
+
     <section class="deal-banner" id="offers">
       <div><span class="eyebrow light">A LITTLE EXTRA JOY</span><h2>More friends.<br>More savings.</h2><p>Invite your friends to shop together and unlock special group prices on selected products.</p><a class="btn btn-light" href="#group-buying">Discover group deals →</a></div>
       <div class="deal-visual"><div class="deal-circle">GROUP<br><b>20% OFF</b><br><small>SELECTED DEALS</small></div><span class="deal-spark spark-one">✦</span><span class="deal-spark spark-two">✧</span><span class="deal-bag">🛍️</span></div>
@@ -115,6 +125,7 @@
         <details><summary>How does group buying work?</summary><p>Customers invite friends to join a selected deal. In this demonstration, the group-buying process is simulated.</p></details>
         <details><summary>Which payment methods are available?</summary><p>The demo checkout displays card, online banking, digital wallet and cash-on-delivery options. No real payment is collected.</p></details>
         <details><summary>Can I track my order?</summary><p>Yes. Use the order tracking section and enter the demo order ID shown after checkout.</p></details>
+        <details><summary>How do SHOPMATE Rewards work?</summary><p>In this demo, customers earn 1 point for every LKR 1,000 spent. A LKR 500 reward becomes available after collecting 100 points.</p></details>
         <details><summary>How can I contact SHOPMATE?</summary><p>Use the contact form, email or telephone details in the Contact section.</p></details>
       </div>
     </section>
@@ -125,7 +136,8 @@
         <div class="contact-line"><span>☎</span><div><b>Telephone</b><a href="tel:+94112345678">+94 11 234 5678</a></div></div>
         <div class="contact-line"><span>⌖</span><div><b>Business address</b><p>Colombo, Sri Lanka (proposed business address)</p></div></div>
         <div class="contact-line"><span>◷</span><div><b>Operating hours</b><p>Monday – Saturday, 9.00 AM – 6.00 PM</p></div></div>
-        <div class="social-links"><a href="https://facebook.com" target="_blank" rel="noopener">Facebook ↗</a><a href="https://instagram.com" target="_blank" rel="noopener">Instagram ↗</a><a href="https://tiktok.com" target="_blank" rel="noopener">TikTok ↗</a></div>
+        <div class="social-links"><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook ↗</a><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram ↗</a><a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok ↗</a><a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube ↗</a></div>
+        <button class="btn btn-outline social-share" id="shareWebsite" type="button">Share SHOPMATE ↗</button>
         <small class="demo-note">Contact details and social links are illustrative. Replace them with your group's actual business details before submission.</small>
       </div>
       <form class="contact-form" id="contactForm"><h3>Send us a message</h3><label>Your name<input required name="name" placeholder="Enter your name"></label><label>Email address<input required type="email" name="email" placeholder="you@example.com"></label><label>Subject<input required name="subject" placeholder="How can we help?"></label><label>Your message<textarea required name="message" rows="4" placeholder="Write your message..."></textarea></label><button class="btn btn-primary" type="submit">Send message →</button><p class="form-hint">Demo form: your message is not sent to a live server.</p></form>
